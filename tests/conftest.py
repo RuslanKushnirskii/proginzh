@@ -1,7 +1,7 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from app.main import app, _reset_db
+from app.main import _reset_db, app
 
 
 @pytest.fixture(autouse=True)
